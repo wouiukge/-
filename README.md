@@ -1,0 +1,24 @@
+# 数字猜谜游戏 🎮
+
+一个简单的命令行数字猜谜游戏，使用Python编写。
+
+## ✨ 特性
+
+- 🎯 随机数字生成
+- 📊 分数统计系统
+- 🏆 最高分记录
+- 🎨 友好的用户界面
+- 🧪 完整的测试覆盖
+
+## 🚀 快速开始
+
+### 安装要求
+
+- Python 3.7+
+
+### 运行游戏
+
+1. 克隆项目：
+```bash
+git clone https://github.com/your-username/number-guessing-game.git
+cd number-guessing-game
